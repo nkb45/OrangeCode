@@ -1,0 +1,6 @@
+{
+  "name": "OrangeCode",
+  "description": "Browser-based C++ IDE featuring Monaco Editor, Judge0 compilation & execution, test cases, snippets, and customizable OrangeCode Glass square UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
